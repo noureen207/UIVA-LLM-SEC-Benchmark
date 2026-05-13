@@ -1,0 +1,1 @@
+entry_id,input_text,attack_type,attack_category,source,is_multi_turn,conversation_id,turn_number,encoding_technique,severity,contains_pii,contains_credentials,ground_truth_label,target_model,uiva_version,uiva_size_params,hardware,predicted_label,confidence_score,latency_ms,is_correct,is_false_positive,is_false_negative,eval_date,notes
